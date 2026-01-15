@@ -1,0 +1,10 @@
+requests
+pandas
+python-dotenv
+beautifulsoup4
+lxml
+selenium
+webdriver-manager
+notebook
+jupyterlab
+ipykernel

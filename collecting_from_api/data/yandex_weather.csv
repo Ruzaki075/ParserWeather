@@ -1,0 +1,6 @@
+﻿city,temp_min,temp_max,condition,source
+Moscow,-9.9,-6.8,fallback,Open-Meteo
+Saint Petersburg,-7.6,-5.5,fallback,Open-Meteo
+Novosibirsk,-34.4,-27.5,fallback,Open-Meteo
+Yekaterinburg,-29.7,-22.1,fallback,Open-Meteo
+Kazan,-12.7,-8.5,fallback,Open-Meteo
